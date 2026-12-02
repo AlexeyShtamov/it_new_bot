@@ -293,5 +293,10 @@
     "hash": "4f1200fe5c21c05210fe7bbe8a4e6406a26dffa13629872e61b3f459c9f9b9b1",
     "topic": "Как работает pull-based backpressure в reactive системах и почему push-based подход приводит к OOM в микросервисах",
     "date": "2026-11-01T15:55:58.892471+00:00"
+  },
+  {
+    "hash": "a8e568c4ac40677a5b213e36147e411728d1416d8ab757afb68cd6d2d299debe",
+    "topic": "Как работает bloom filter и почему его используют для оптимизации запросов в LSM-деревьях (RocksDB, LevelDB)",
+    "date": "2026-12-02T06:45:47.394582+00:00"
   }
 ]
