@@ -1,35 +1,5 @@
 [
   {
-    "hash": "21464c9f4644fe19315007b288680c19669a10d4ec3e4e84d50f24a3eb3c950d",
-    "title": "Nvidia to Acquire Hugging Face",
-    "date": "2026-09-03T16:53:16.190445+00:00"
-  },
-  {
-    "hash": "bce854176ca38d0e11941970e72856160913515fced716779b0b4dc1ecd399cd",
-    "title": "Vert.x Event-Loop vs Virtual Threads: Jactl Suspend/Resume Benchmark",
-    "date": "2026-09-03T17:08:26.601892+00:00"
-  },
-  {
-    "hash": "7f3840158c281d685c466bb9c329115f04da85d5730363c75ca0c18cba66514c",
-    "title": "Presentation: Instrumentation at Scale: Having Your Performance Cake and Eating It Too",
-    "date": "2026-09-03T17:10:46.435955+00:00"
-  },
-  {
-    "hash": "8cc065be9125dbe7d1cdedc60f7ad0ad764ffc7be648d602bbf56c778738d90c",
-    "topic": "Что такое токенизация и почему LLM «не умеют считать буквы»",
-    "date": "2026-09-03T17:25:01.687935+00:00"
-  },
-  {
-    "hash": "63708fcc2212b51977f1617349e7972aecdefbc25953db18a35d1e5f2cfe2737",
-    "topic": "Что такое MVCC и как он спасает базы данных от блокировок",
-    "date": "2026-09-03T17:28:06.601822+00:00"
-  },
-  {
-    "hash": "432ceb4a7fd9b068ccdc6c3e6fafb48d71d61cbfc1dd65fe6511907f4d226ff3",
-    "topic": "Saga pattern: как управлять распределёнными транзакциями без 2PC",
-    "date": "2026-09-03T17:33:56.658694+00:00"
-  },
-  {
     "hash": "f20bd3eb25784dd3fcee61b0ae5a48fd1210ece6210b6792207e4ce4dbf676a7",
     "topic": "Rate limiting: алгоритмы token bucket, leaky bucket, sliding window",
     "date": "2026-09-04T13:24:25.609087+00:00"
@@ -298,5 +268,10 @@
     "hash": "a8e568c4ac40677a5b213e36147e411728d1416d8ab757afb68cd6d2d299debe",
     "topic": "Как работает bloom filter и почему его используют для оптимизации запросов в LSM-деревьях (RocksDB, LevelDB)",
     "date": "2026-12-02T06:45:47.394582+00:00"
+  },
+  {
+    "hash": "63708fcc2212b51977f1617349e7972aecdefbc25953db18a35d1e5f2cfe2737",
+    "topic": "Что такое MVCC и как он спасает базы данных от блокировок",
+    "date": "2026-12-03T11:13:41.121745+00:00"
   }
 ]
